@@ -1,7 +1,7 @@
-#Custom functions
+# Custom functions
 Each function will be more defined than the included comments in the gui.pde file. Note that functions defined in the pop-up window are not included in this section. Refer to the pop-up window wiki page for more information for those. 
 
-##Function list
+## Function list
 1. setup() and draw() brief overview
 2. Export(), window(), Logs(), Angles(), Reset()
 3. INPUT()
