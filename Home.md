@@ -9,9 +9,9 @@ Buttons, textareas, textfields, and other variables in ControlP5's library have 
 In setup(), most variables must also be defined as an instance of itself, like so:
 
 > void setup()
->     {
->     my_button = new ControlP5(this);
->     }
+     {
+     my_button = new ControlP5(this);
+     }
 
 Think of this variable as an object; in order to modify it, we apply methods to change its behavior. Official documentation of the different methods available to ControlP5 objects can be found [here](http://www.sojamo.de/libraries/controlP5/). Some basic ones are demonstrated here:
 
