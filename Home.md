@@ -1,4 +1,4 @@
-# Welcome and code explanation
+# Welcome and ControlP5 Crash Course
 This is the start of the documentation for Processing 3, ControlP5, and the custom functions used in the GUI. This first post will cover all of the basics of how ControlP5 works, as it does the majority of the heavy lifting for the GUI in Processing 3. The documentation is available for ControlP5, but some of it is poorly documented and sparsely explained. The ultimate purpose of this section is to give a crash course on ControlP5.
 
 ## Initializing ControlP5 Variables
