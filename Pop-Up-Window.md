@@ -2,7 +2,6 @@
 The pop-up window created in the GUI is the most unintuitive part of the GUI, so some extra time will be dedicated to outlining some main notes. 
 
 ## Code from gui.pde
-Some code from the source file will be referenced to make explaining easier. 
 ```
 class PWindow extends PApplet 
 {
