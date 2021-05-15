@@ -36,7 +36,7 @@ Note that you can repeat the method on one line. The method per line style is op
      println("The test button was pressed");
      }
 ```
-The way ControlP5 works makes it so this function runs whenever the button we labeled as "Test" is pressed. This example was done for a button, but the same process applies to almost all of the objects in ControlP5. It's also important to note that more buttons can be added by repeating the addButton method with our original button. Essentially, my_button.addButton("New_button") will create a new button called, "New_button".
+The way ControlP5 works makes it so this function runs any code in that function whenever the button we labeled as "Test" is pressed. This example was done for a button, but the same process applies to almost all of the objects in ControlP5. It's also important to note that more buttons can be added by repeating the addButton method with our original button. Essentially, my_button.addButton("New_button") will create a new button called, "New_button".
 
 Now that the basics of ControlP5 have been covered, further documentation will include all specific functions created and made, how to use them, and what modifications can be made to each.
 
