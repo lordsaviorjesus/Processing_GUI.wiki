@@ -4,8 +4,9 @@ This is the start of the documentation for Processing 3, ControlP5, and the cust
 ## Initializing ControlP5 Variables
 Buttons, textareas, textfields, and other variables in ControlP5's library have to be defined differently than standard Processing 3 variables. This is an example of how to create a button, but the process is virtually the same for any other tool defined in ControlP5.
 
-> ControlP5 my_button; > 
-
+```
+ ControlP5 my_button; 
+```
 
 In setup(), most variables must also be defined as an instance of itself, like so:
 
