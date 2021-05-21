@@ -6,7 +6,44 @@ Each function will be more defined than the included comments in the gui.pde fil
 In setup, the window is sized to 720x540, with the default font set to Arial. Buttons are all initialized with their respective properties, as well as the single input textfield and two display textareas. the StringList animals and the StringList degrees are both lists used to keep track of animal collar ids and recorded angles of when the animals are located. While the values are not necessarily practical, these functions can be easily adapted to record different data. 
 
 ### 2. Export(), window(), Logs(), Angles(), Reset()
-Each of these functions is responsible for running code when the button is pressed. Reset, Angles, and Logs all simply erase the corresponding data associated with their button name. 
+Here's an example of Export(). More documentation is included in the other sections of the wiki, but essentially export is doing simple file I/O to create a text file of the degree angles recorded. The purpose of export is to demo the ease of exporting data, whatever it may be. 
+```
+void Export()
+  /*
+  * Exports values stored in StringList degrees into a text file separated by 
+  * lines. 
+  */
+  {
+  if (degrees.size() > 0) //Making sure list not 0
+    {
+    for (int i = 0; i < degrees.size(); i++) //All items in list
+      {
+      output.println(degrees.get(i)); //Write to each line in file
+      }
+    output.flush();
+    output.close();
+    exit(); //this is optional; exit() closes the GUI
+    }
+  }
+```
+Window() is slightly more complicated. The issues with Window() are documented in the issues section of the wiki, but Window() code is written to where the window only opens if the count variable is in a certain range. Without this, when the GUI is launched from Processing, the Window() function runs automatically, which causes both the main GUI window and the secondary window to launch on startup. The count variable fixes this issue.
+```
+void Window()
+ /*
+  * Opens a pop-up window. Pop up window properties are controlled in the class
+  * located at the bottom of the sketch. See GitHub issues page for issues with
+  * resizing the popup window.
+  */
+  {
+  count += 1; //See GitHub issues page
+  if (count == 2)
+    {
+    if(win == null) win = new PWindow();
+    count = 1;
+    }
+  }
+```
+The rest of the functions are fairly straightforward and well documented in the sketch file. They essentially clear any StringLists storing data and reset textfields, areafields, and drawArrow to their default values. 
 
 ### 3. INPUT(String raw_angle)
 Input registers whenever the user types in a number into the textfield and hits the "Enter" key. This string value is converted into a float, whose converted value is then stored in the degrees list as well as the animals list. This assumes the user is entering in either integers or floats. If anything else is entered, Processing 3 does run into issues in the console, but the performance of the GUI is unaffected. 
